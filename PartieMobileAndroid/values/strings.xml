@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Produits</string>
+    <string name="label_get_all_products">Afficher Tous les produits</string>
+    <string name="label_Create_Product">Ajouter Produit</string>
+    <string name="label_update_product">Modifier un Produit</string>
+    <string name="label_delete_product">Supprimer un Produit</string>
+    <string name="label_Ajouter_Produit">Ajouter Produit</string>
+    <string name="label_name">Entrez le nom du produit</string>
+    <string name="label_description">Entrez la description</string>
+    <string name="label_price">Entrez le prix</string>
+    <string name="label_succes">Opération effectué avec succès</string>
+    <string name="label_erreur">Opération non effectuée : Echec !!!</string>
+    <string name="label_selection_produit">Sélectionnez le produit à supprimer</string>
+    <string name="label_btn_supprimer">Supprimer</string>
+</resources>
